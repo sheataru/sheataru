@@ -1,10 +1,4 @@
-hi, i’m shea
-
-i’m interested in making client side minecraft mods
-
-i know kotlin, might learn java if i want a career in SE
-
-pronouns - any/all
+bs factory
 
 <p align="center" >
     <img src="https://github-readme-stats.vercel.app/api?username=sheataru&theme=great-gatsby&show_icons=true&hide_border=false&count_private=false"/>
